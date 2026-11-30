@@ -16,7 +16,7 @@ Some other things I like: playing the bass guitar, trying to make vegan sushi, r
 
 I also love hearing from new people. You can schedule a meeting with me [here](https://calendar.app.google/BbNskPcYvtXZPTMt6), or reach out to me at rcalcott@g.harvard.edu.
 
-<br><br><br>
+<hr style="margin: 2.5em 0; border: 0; border-top: 1px solid currentColor; opacity: 0.35;">
 
 ## Selected Publications
 
@@ -62,7 +62,7 @@ Earp, B.D.\*, Mann, S.P.\*, **Calcott, R.**, … Savulescu, J., Clark, M.<br>
 
 \* = Equal contribution
 
-<br><br><br>
+<hr style="margin: 2.5em 0; border: 0; border-top: 1px solid currentColor; opacity: 0.35;">
 
 ## Writing {#writing}
 
@@ -73,7 +73,7 @@ I write a Substack, [*Drift Diffusion*](https://substack.com/@rachelcalcott9), w
 
 In a former life, I wrote for the [*Yale Daily News*](https://yaledailynews.com/author/rachel-calcott), edited the [*Yale Herald*](https://yale-herald.com), and interned at [*Texas Monthly*](https://www.texasmonthly.com/news-politics/excess-vaccine-doses-el-paso-truckers/), the national magazine of Texas.
 
-<br><br><br>
+<hr style="margin: 2.5em 0; border: 0; border-top: 1px solid currentColor; opacity: 0.35;">
 
 ## Way Through App {#way-through}
 
@@ -81,7 +81,7 @@ In a former life, I wrote for the [*Yale Daily News*](https://yaledailynews.com/
 
 In 2024 I got concussed, and remained seriously concussed for the next two years. Few people talk about long-lasting concussion symptoms (sometimes called post-concussion syndrome), but studies estimate that 10% to 30% of concussions result in persistent symptoms. I'm one of the lucky ones who fully recovered. After finally finding a treatment that worked for me, I built [Way Through](https://rcalcott9.github.io/pcs-website/), a website that summarizes and guides you through the scientific literature on concussion treatment. I'm always happy to chat with people trying to find their own way through (email: [rcalcott@g.harvard.edu](mailto:rcalcott@g.harvard.edu)).
 
-<br><br><br>
+<hr style="margin: 2.5em 0; border: 0; border-top: 1px solid currentColor; opacity: 0.35;">
 
 ## Teaching
 
