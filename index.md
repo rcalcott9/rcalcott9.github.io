@@ -20,8 +20,6 @@ I also love hearing from new people. You can schedule a meeting with me [here](h
 
 ## Selected Publications
 
-{% include paper-cards.html %}
-
 **Humans Initiate, LLMs Follow: Convention Lock-In and Adaptive Coordination in Human-LLM Groups**<br>
 **Calcott, R.**, Braga, A., Michala, J., Kleiman-Weiner, M.<br>
 *HAIC Workshop, NeurIPS* (2026) [[Paper]](https://drive.google.com/file/d/10fj-hB35ZdMQZ3T0Y7Uoa4I-2jUE0qHU/view?usp=sharing)
@@ -64,6 +62,8 @@ Earp, B.D.\*, Mann, S.P.\*, **Calcott, R.**, … Savulescu, J., Clark, M.<br>
 
 \* = Equal contribution
 
+<br><br><br>
+
 ## Writing {#writing}
 
 Review of Clark Elliott's *The Ghost in My Brain*, a memoir of concussion recovery.<br>
@@ -73,11 +73,15 @@ I write a Substack, [*Drift Diffusion*](https://substack.com/@rachelcalcott9), w
 
 In a former life, I wrote for the [*Yale Daily News*](https://yaledailynews.com/author/rachel-calcott), edited the [*Yale Herald*](https://yale-herald.com), and interned at [*Texas Monthly*](https://www.texasmonthly.com/news-politics/excess-vaccine-doses-el-paso-truckers/), the national magazine of Texas.
 
+<br><br><br>
+
 ## Way Through App {#way-through}
 
 {% include wt-wheel.html %}
 
 In 2024 I got concussed, and remained seriously concussed for the next two years. Few people talk about long-lasting concussion symptoms (sometimes called post-concussion syndrome), but studies estimate that 10% to 30% of concussions result in persistent symptoms. I'm one of the lucky ones who fully recovered. After finally finding a treatment that worked for me, I built [Way Through](https://rcalcott9.github.io/pcs-website/), a website that summarizes and guides you through the scientific literature on concussion treatment. I'm always happy to chat with people trying to find their own way through (email: [rcalcott@g.harvard.edu](mailto:rcalcott@g.harvard.edu)).
+
+<br><br><br>
 
 ## Teaching
 
