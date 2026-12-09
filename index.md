@@ -32,6 +32,10 @@ I also love hearing from new people. You can schedule a meeting with me [here](h
 Chiu, Y.Y., Lee, M., **Calcott, R.**, … Levine, S.<br>
 *ICLR* (2026) [[Paper]](https://arxiv.org/abs/2510.16380) [[Website]](https://morebench.github.io)
 
+**Mutual Observability Determines When Precedent is Moralized in Multi-Agent Coordination Games**<br>
+**Calcott, R.**, Braga, A., Cushman, F., Le Pargneux, A.<br>
+*Proceedings of the 48th Annual Meeting of the Cognitive Science Society* (2026) [[Paper]](https://escholarship.org/uc/item/61g2d7kt)
+
 **Superrational Coordination in LLMs**<br>
 **Calcott, R.**, Michala, J., Kleiman-Weiner, M.<br>
 *In prep* (2026)
