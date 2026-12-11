@@ -14,7 +14,7 @@ I’m also an editor at [Pax Machina](https://paxmachina.ai), where we publish p
 
 Some other things I like: playing the bass guitar, trying to make vegan sushi, running along the Charles river, reading and writing science fiction.
 
-I also love hearing from new people. You can schedule a meeting with me [here](https://calendar.app.google/BbNskPcYvtXZPTMt6), or reach out to me at rcalcott@g.harvard.edu.
+I also love hearing from new people. You can reach me by email at [rcalcott@g.harvard.edu](mailto:rcalcott@g.harvard.edu).
 
 <hr style="margin: 2.5em 0; border: 0; border-top: 1px solid currentColor; opacity: 0.35;">
 
